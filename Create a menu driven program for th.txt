@@ -1,0 +1,10 @@
+Create a menu driven program for the following specifications
+Header file: mnudrvprg_020_runtime_environment_routines.h
+Function in header file: fn_mnudrvprg_020_routine_environment_routines()
+case1: fn_ret_et_helloworld_srl()
+case2: fn_ret_et_helloworld_prl()
+case3: fn_ret_tid_helloworld_srl()
+case4: fn_ret_tid_helloworld_prl()
+
+call "fn_mnudrvprg_020_runtime_environment_routines()"
+from main.cpp
